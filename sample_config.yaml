@@ -1,0 +1,25 @@
+# Sample configuration for the Russian Federation scanner
+url: "https://example.com"
+max_pages: 5
+delay_between_requests: 2.0
+browser_type: "chromium"
+headless: true
+viewport_width: 1920
+viewport_height: 1080
+mobile_emulation: false
+contexts:
+  - "clean"
+  - "persistent"
+  - "geo-RU"
+capture_network_traffic: true
+capture_cookies: true
+capture_storage: true
+capture_fingerprints: true
+check_legal_documents: true
+ai_analysis_enabled: true
+output_format: "json"
+output_path: "./scan_reports"
+enable_ai_behavioral_scanning: true
+enable_cross_border_detection: true
+enable_advertising_law_check: true
+enable_infrastructure_security: true
