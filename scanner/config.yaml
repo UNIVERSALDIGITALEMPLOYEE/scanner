@@ -1,0 +1,26 @@
+# Scanner Configuration File
+settings:
+  timeout: 30
+  max_retries: 3
+  user_agent: "ScannerBot/1.0"
+  
+detectors:
+  pd_detector:
+    enabled: true
+    sensitivity: medium
+  
+  ad_detector:
+    enabled: true
+    sensitivity: high
+  
+  infra_detector:
+    enabled: true
+    sensitivity: medium
+  
+  hidden_detector:
+    enabled: true
+    sensitivity: low
+
+output:
+  format: json
+  path: ./reports/
